@@ -1,0 +1,25 @@
+{
+  "silent": {
+    "quiet": 1.0,
+    "clipped": 0.0,
+    "high_band": 0.0,
+    "flags": [
+      "mostly quiet"
+    ]
+  },
+  "overloaded": {
+    "quiet": 0.0,
+    "clipped": 0.665,
+    "high_band": 0.0006796963048939793,
+    "flags": [
+      "clipping",
+      "limited bandwidth"
+    ]
+  },
+  "wide": {
+    "quiet": 0.0,
+    "clipped": 0.0,
+    "high_band": 0.0588235257246151,
+    "flags": []
+  }
+}
